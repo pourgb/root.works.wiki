@@ -703,7 +703,7 @@ flowchart TD
     Reactor --> NWaste[nuclear_waste]
     Reactor -->|Heat| TempGauge[Core Temperature K]
     Steam --> Turbine[Steam Turbine]
-    Turbine --> Electricity["~1&#44;000 kW"]
+    Turbine --> Electricity["~1000 kW"]
     NWaste -->|Gold-Lead Pipe| WasteStorage[Waste Storage]
 ```
 
@@ -726,7 +726,7 @@ flowchart TD
     Tritium --> FusionCore
     LiqN2["Liquid Nitrogen<br/>Cryocooling"] --> FusionCore
     FusionCore --> SuperN2[superheated_nitrogen]
-    FusionCore --> MassivePower["~500&#44;000 kW"]
+    FusionCore --> MassivePower["~500000 kW"]
     MassivePower --> SiCu["SiCu Cable Manifold<br/>Required"]
     SiCu --> MegaTx[Mega Transformers]
     MegaTx --> Grid[Power Grid]
