@@ -824,7 +824,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    WaterStarved[Water Starved] --> CoreTemp["Core Temp 10,000 K"]
+    WaterStarved[Water Starved] --> CoreTemp["Core Temp 10000 K"]
     WasteBlocked[Waste Buffer Full] --> CoreTemp
     NoControlRod[No Control Rods] --> CoreTemp
     CoreTemp --> Meltdown[25-Tile Nuclear Blast]
