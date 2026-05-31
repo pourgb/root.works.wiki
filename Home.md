@@ -362,7 +362,7 @@ flowchart TD
     Deuterium --> FusionReactor[Fusion Reactor]
     Tritium --> FusionReactor
     LiquidN2["Liquid Nitrogen<br/>Cryocooling"] --> FusionReactor
-    FusionCharge["Fusion Chargers<br/> 1&#44;000&#44;000 kJ to ignite"] --> FusionReactor
+    FusionCharge["Fusion Chargers<br/> 1M kJ to ignite"] --> FusionReactor
     FusionReactor --> SuperheatedN2[superheated_nitrogen]
     FusionReactor --> MassivePower[Extreme Power Output]
     MassivePower --> SiCuCable[SiCu Cable Manifold]
