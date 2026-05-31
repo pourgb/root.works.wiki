@@ -747,7 +747,7 @@ flowchart TD
     AntimatterCell[antimatter_cell] --> Annihilator[Annihilation Reactor]
     Matter --> Annihilator
     QStabilizer["Quantum Stabilizer<br/>Within 7 tiles<br/>1M kW"] --> Annihilator
-    Annihilator --> VastPower["~5,000,000 kW"]
+    Annihilator --> VastPower["~5&#44;000&#44;000 kW"]
     Annihilator --> OntologicalIndex["Ontological Stability Index<br/> 0% = REALITY COLLAPSE"]
 ```
 
